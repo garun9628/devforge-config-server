@@ -8,3 +8,16 @@ spring:
     username: user
     password: password
     driver-class-name: org.postgresql.Driver
+
+  ai:
+    model-chat: openai
+    openai:
+      api-key: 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
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        options:
+          model: deepseek/deepseek-v4.1-flash-1214
+          temperature: 0.2
+      embedding:
+        options:
+        model: qwen/qwen3-embedding-8b
